@@ -30,6 +30,8 @@ Funciona en el navegador (la primera vez tarda en cargar y necesita internet). T
 
 ## Para quien programe
 
+**Para retomar el proyecto (persona o IA):** lee [RELEVO.md](RELEVO.md).
+
 La web está en `web/`, el motor de imagen en los archivos `.py` de la raíz (en la web corre con Pyodide) y la ventana del PC en `desktop_web.py`.
 
 ```powershell
